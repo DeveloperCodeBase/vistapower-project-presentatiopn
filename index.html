@@ -1,0 +1,1727 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Vista | ارائه دمو: امکان‌سنجی و انتخاب هوشمند پروژه‌ها</title>
+
+    <link rel="stylesheet" href="vendor/reveal/dist/reset.css" />
+    <link rel="stylesheet" href="vendor/reveal/dist/reveal.css" />
+    <link rel="stylesheet" href="css/vista-portfolio-theme.css" />
+  </head>
+  <body>
+    <div class="deck-timeline" id="deckTimeline" aria-label="تایم‌لاین اسلایدها">
+      <div class="deck-timeline__label" id="deckTimelineLabel">…</div>
+      <div class="deck-timeline__track" aria-hidden="true">
+        <div class="deck-timeline__line"></div>
+        <div class="deck-timeline__dots"></div>
+      </div>
+      <div class="deck-timeline__hint">کلیک روی نقاط: رفتن به اسلاید</div>
+    </div>
+
+    <div class="embed-modal" id="embedModal" role="dialog" aria-modal="true" aria-label="نمایش وب‌سایت درون ارائه">
+      <div class="embed-modal__panel">
+        <div class="embed-modal__bar">
+          <div class="embed-modal__title">
+            نمایش وب‌سایت:
+            <code id="embedUrlCode">…</code>
+          </div>
+          <div class="embed-modal__actions">
+            <a class="btn btn--primary" id="embedOpenNewTab" href="#" target="_blank" rel="noopener">باز کردن در تب جدید</a>
+            <button class="btn" id="embedClose" type="button">بستن</button>
+          </div>
+        </div>
+        <div class="embed-modal__hint">
+          اگر وب‌سایت داخل این پنجره نمایش داده نشد، احتمالاً به‌دلیل سیاست‌های امنیتی/کوکی مرورگر است؛ از گزینه «تب جدید» استفاده کنید.
+        </div>
+        <iframe id="embedFrame" title="Embedded Website" referrerpolicy="no-referrer"></iframe>
+      </div>
+    </div>
+
+    <div class="reveal">
+      <div class="slides">
+        <!-- Slide 1 -->
+        <section class="vista-slide" data-scheme="strategy" data-timeline="عنوان">
+          <div class="slide-surface">
+            <svg class="watermark" style="color: var(--accent);" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M42 156 C76 118, 106 124, 132 96 C154 72, 176 82, 198 54" />
+                <path d="M44 174 H196" opacity="0.35" />
+                <path d="M68 174 V114" opacity="0.35" />
+                <path d="M118 174 V86" opacity="0.35" />
+                <path d="M168 174 V66" opacity="0.35" />
+              </g>
+              <g fill="currentColor">
+                <circle cx="42" cy="156" r="10" />
+                <circle cx="132" cy="96" r="10" />
+                <circle cx="198" cy="54" r="10" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="شبکه هوشمند ابتکار ویستا" />
+                <div class="brand__text">
+                  <div class="brand__name">شبکه هوشمند ابتکار ویستا</div>
+                  <div class="brand__meta">ارائه‌دهنده: مسعود بخشی (مدیرعامل)</div>
+                </div>
+              </div>
+              <div class="client">
+                <span>ارائه برای: شرکت برق منطقه‌ای استان سمنان</span>
+                <img src="assets/logos/client.svg" alt="کارفرما" />
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <span class="kicker">نسخه دمو | ارائه حضوری ۱۰ تا ۱۵ دقیقه</span>
+                <h1>سامانه امکان‌سنجی و انتخاب هوشمند پروژه‌ها</h1>
+                <div class="subtitle">
+                  <span class="ltr">Project Feasibility &amp; Smart Portfolio Selection</span><br />
+                  تصمیم‌گیری استاندارد، داده‌محور و قابل ممیزی برای تصویب سرمایه‌گذاری
+                </div>
+                <div class="btnrow">
+                  <a class="btn btn--primary" href="https://project.vistapower.ir/" target="_blank" rel="noopener">ورود به دمو سامانه</a>
+                  <a class="btn" data-embed-url="https://project.vistapower.ir/" href="#">باز کردن دمو داخل ارائه</a>
+                </div>
+              </div>
+
+              <div class="slide-visual" aria-hidden="true">
+                <svg class="ill" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="g1" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" style="stop-color: var(--accent); stop-opacity: 0.92" />
+                      <stop offset="1" style="stop-color: var(--accent-2); stop-opacity: 0.92" />
+                    </linearGradient>
+                    <linearGradient id="glass" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" stop-color="rgba(255,255,255,0.96)" />
+                      <stop offset="1" stop-color="rgba(255,255,255,0.72)" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect x="70" y="80" width="660" height="420" rx="28" fill="url(#glass)" stroke="rgba(11,18,32,0.12)" stroke-width="2" />
+                  <rect x="105" y="120" width="150" height="340" rx="18" fill="rgba(79,70,229,0.08)" stroke="rgba(79,70,229,0.18)" stroke-width="2" />
+                  <rect x="275" y="120" width="425" height="210" rx="18" fill="rgba(16,185,129,0.07)" stroke="rgba(16,185,129,0.18)" stroke-width="2" />
+                  <rect x="275" y="350" width="425" height="110" rx="18" fill="rgba(2,132,199,0.06)" stroke="rgba(2,132,199,0.16)" stroke-width="2" />
+
+                  <g fill="rgba(11,18,32,0.42)">
+                    <rect x="130" y="146" width="100" height="12" rx="6" />
+                    <rect x="130" y="176" width="88" height="10" rx="5" opacity="0.75" />
+                    <rect x="130" y="206" width="96" height="10" rx="5" opacity="0.75" />
+                    <rect x="130" y="236" width="80" height="10" rx="5" opacity="0.75" />
+                  </g>
+
+                  <g fill="none" stroke="rgba(11,18,32,0.20)" stroke-width="3" stroke-linecap="round">
+                    <path d="M310 270 C360 205, 430 210, 490 240 C540 265, 610 252, 665 205" />
+                  </g>
+                  <g fill="url(#g1)">
+                    <circle cx="310" cy="270" r="9" />
+                    <circle cx="420" cy="222" r="9" />
+                    <circle cx="520" cy="264" r="9" />
+                    <circle cx="665" cy="205" r="9" />
+                  </g>
+
+                  <g>
+                    <rect x="305" y="370" width="120" height="70" rx="16" fill="rgba(79,70,229,0.10)" stroke="rgba(79,70,229,0.20)" stroke-width="2" />
+                    <rect x="445" y="370" width="120" height="70" rx="16" fill="rgba(16,185,129,0.10)" stroke="rgba(16,185,129,0.20)" stroke-width="2" />
+                    <rect x="585" y="370" width="90" height="70" rx="16" fill="rgba(245,158,11,0.09)" stroke="rgba(245,158,11,0.18)" stroke-width="2" />
+                  </g>
+                  <g fill="rgba(11,18,32,0.55)">
+                    <rect x="325" y="392" width="80" height="10" rx="5" />
+                    <rect x="465" y="392" width="80" height="10" rx="5" />
+                    <rect x="604" y="392" width="52" height="10" rx="5" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>نسخه دمو | بهمن ۱۴۰۴</div>
+              <div>
+                <a href="https://project.vistapower.ir/" target="_blank" rel="noopener" class="ltr">project.vistapower.ir</a>
+              </div>
+            </div>
+          </div>
+          <aside class="notes">
+            امروز دمو سامانه امکان‌سنجی و انتخاب هوشمند پروژه‌ها را ارائه می‌کنیم؛ یک پلتفرم تحت وب برای مدیریت ورودی پروژه‌ها، ارزیابی چندبعدی امکان‌سنجی،
+            امتیازدهی و انتخاب سبد پروژه‌های بهینه بر اساس اهداف، محدودیت‌ها و منابع سازمان. هدف نهایی، تصمیم‌گیری شفاف، قابل دفاع و قابل ممیزی برای سرمایه‌گذاری
+            و اجرای پروژه‌هاست.
+          </aside>
+        </section>
+
+        <!-- Slide 2 -->
+        <section class="vista-slide" data-scheme="problem" data-timeline="مسئله">
+          <div class="slide-surface">
+            <svg class="watermark" style="color: var(--accent);" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M54 62 H186" />
+                <path d="M54 120 H150" opacity="0.7" />
+                <path d="M54 178 H170" opacity="0.55" />
+                <path d="M170 120 L186 104" />
+                <path d="M186 104 L202 120" />
+                <path d="M186 104 V86" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="شبکه هوشمند ابتکار ویستا" />
+                <div class="brand__text">
+                  <div class="brand__name">شبکه هوشمند ابتکار ویستا</div>
+                  <div class="brand__meta">ارائه‌دهنده: مسعود بخشی (مدیرعامل)</div>
+                </div>
+              </div>
+              <div class="client">
+                <span>ارائه برای: شرکت برق منطقه‌ای استان سمنان</span>
+                <img src="assets/logos/client.svg" alt="کارفرما" />
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <span class="kicker">چرا این سامانه لازم است؟</span>
+                <h2>مسئله سازمانی که حل می‌کنیم</h2>
+                <ul class="bullets">
+                  <li class="fragment">تصمیم‌گیری پروژه‌ها پراکنده و بعضاً سلیقه‌ای</li>
+                  <li class="fragment">نبود معیار واحد برای مقایسه پروژه‌ها و اولویت‌بندی</li>
+                  <li class="fragment">تضاد بین بودجه، منابع و اولویت‌ها (Capacity vs. Demand)</li>
+                  <li class="fragment">دشواری دفاع مدیریتی و ممیزی (Auditability)</li>
+                </ul>
+              </div>
+
+              <div class="slide-visual" aria-hidden="true">
+                <svg class="ill" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="pg" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" style="stop-color: var(--accent); stop-opacity: 0.92" />
+                      <stop offset="1" style="stop-color: var(--accent-2); stop-opacity: 0.92" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect x="110" y="115" width="560" height="370" rx="28" fill="rgba(255,255,255,0.78)" stroke="rgba(11,18,32,0.12)" stroke-width="2" />
+
+                  <g fill="rgba(11,18,32,0.08)" stroke="rgba(11,18,32,0.16)" stroke-width="2">
+                    <rect x="150" y="160" width="200" height="90" rx="18" />
+                    <rect x="390" y="165" width="240" height="80" rx="18" />
+                    <rect x="170" y="280" width="240" height="90" rx="18" />
+                    <rect x="440" y="290" width="190" height="80" rx="18" />
+                  </g>
+
+                  <g fill="none" stroke="rgba(11,18,32,0.20)" stroke-width="3" stroke-linecap="round">
+                    <path d="M250 250 C270 285, 310 300, 340 320" />
+                    <path d="M510 245 C490 275, 470 295, 440 310" />
+                    <path d="M390 320 C430 305, 470 300, 520 320" />
+                  </g>
+
+                  <g fill="url(#pg)">
+                    <circle cx="250" cy="250" r="9" />
+                    <circle cx="510" cy="245" r="9" />
+                    <circle cx="390" cy="320" r="9" />
+                    <circle cx="440" cy="310" r="9" />
+                    <circle cx="340" cy="320" r="9" />
+                    <circle cx="520" cy="320" r="9" />
+                  </g>
+
+                  <g fill="rgba(225,29,72,0.12)" stroke="rgba(225,29,72,0.26)" stroke-width="2">
+                    <circle cx="610" cy="410" r="60" />
+                  </g>
+                  <g fill="rgba(225,29,72,0.88)">
+                    <path d="M606 442 C606 410, 642 418, 632 390 C622 360, 578 360, 578 392" fill="none" stroke="rgba(225,29,72,0.88)" stroke-width="8" stroke-linecap="round" />
+                    <circle cx="604" cy="455" r="6" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>هدف: تبدیل انتخاب پروژه از ذهنی به داده‌محور</div>
+              <div><a href="https://project.vistapower.ir/" target="_blank" rel="noopener" class="ltr">project.vistapower.ir</a></div>
+            </div>
+          </div>
+          <aside class="notes">
+            در سازمان‌های عملیاتی، پروژه‌ها زیادند اما منابع محدود است. وقتی معیار واحد و قابل اندازه‌گیری برای انتخاب نباشد، نتیجه تصمیم‌گیری‌های پراکنده،
+            دوباره‌کاری و اختلاف بین واحدهاست. این سامانه می‌آید تا انتخاب پروژه‌ها را از حالت ذهنی خارج کرده و تبدیل به یک فرآیند استاندارد، داده‌محور و قابل دفاع کند.
+          </aside>
+        </section>
+
+        <!-- Slide 3 -->
+        <section class="vista-slide" data-scheme="strategy" data-timeline="هدف">
+          <div class="slide-surface">
+            <svg class="watermark" style="color: var(--accent);" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M54 70 H186" />
+                <path d="M54 120 H156" opacity="0.75" />
+                <path d="M54 170 H132" opacity="0.55" />
+                <path d="M186 70 L156 120 L132 170" opacity="0.75" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="شبکه هوشمند ابتکار ویستا" />
+                <div class="brand__text">
+                  <div class="brand__name">شبکه هوشمند ابتکار ویستا</div>
+                  <div class="brand__meta">ارائه‌دهنده: مسعود بخشی (مدیرعامل)</div>
+                </div>
+              </div>
+              <div class="client">
+                <span>ارائه برای: شرکت برق منطقه‌ای استان سمنان</span>
+                <img src="assets/logos/client.svg" alt="کارفرما" />
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <span class="kicker">خروجی فقط یک «لیست» نیست</span>
+                <h2>هدف و خروجی نهایی سامانه</h2>
+                <ul class="bullets">
+                  <li class="fragment">استانداردسازی مسیر «ورود پروژه» تا «تصویب»</li>
+                  <li class="fragment">امکان‌سنجی چندبعدی: مالی، فنی، ریسک، راهبردی</li>
+                  <li class="fragment">رتبه‌بندی و انتخاب سبد پروژه‌ها با محدودیت‌های واقعی</li>
+                  <li class="fragment">گزارش مدیریتی + ثبت مسیر تصمیم (<span class="ltr">Decision Trail</span>)</li>
+                </ul>
+              </div>
+
+              <div class="slide-visual" aria-hidden="true">
+                <svg class="ill" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="sg" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" style="stop-color: var(--accent); stop-opacity: 0.92" />
+                      <stop offset="1" style="stop-color: var(--accent-2); stop-opacity: 0.92" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect x="120" y="120" width="560" height="360" rx="28" fill="rgba(255,255,255,0.80)" stroke="rgba(11,18,32,0.12)" stroke-width="2" />
+
+                  <g>
+                    <rect x="160" y="170" width="150" height="70" rx="18" fill="rgba(79,70,229,0.10)" stroke="rgba(79,70,229,0.20)" stroke-width="2" />
+                    <rect x="325" y="170" width="150" height="70" rx="18" fill="rgba(16,185,129,0.10)" stroke="rgba(16,185,129,0.20)" stroke-width="2" />
+                    <rect x="490" y="170" width="150" height="70" rx="18" fill="rgba(2,132,199,0.08)" stroke="rgba(2,132,199,0.18)" stroke-width="2" />
+
+                    <rect x="160" y="270" width="230" height="80" rx="18" fill="rgba(245,158,11,0.08)" stroke="rgba(245,158,11,0.18)" stroke-width="2" />
+                    <rect x="410" y="270" width="230" height="80" rx="18" fill="rgba(225,29,72,0.07)" stroke="rgba(225,29,72,0.16)" stroke-width="2" />
+                  </g>
+
+                  <g fill="none" stroke="rgba(11,18,32,0.22)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M310 205 H325" />
+                    <path d="M475 205 H490" />
+                    <path d="M275 240 V270" />
+                    <path d="M525 240 V270" />
+                    <path d="M390 310 H410" />
+                  </g>
+
+                  <g fill="url(#sg)">
+                    <circle cx="318" cy="205" r="7" />
+                    <circle cx="482" cy="205" r="7" />
+                    <circle cx="275" cy="256" r="7" />
+                    <circle cx="525" cy="256" r="7" />
+                    <circle cx="400" cy="310" r="7" />
+                  </g>
+
+                  <g fill="rgba(11,18,32,0.48)">
+                    <rect x="180" y="195" width="80" height="10" rx="5" />
+                    <rect x="345" y="195" width="92" height="10" rx="5" />
+                    <rect x="510" y="195" width="96" height="10" rx="5" />
+                    <rect x="185" y="300" width="160" height="10" rx="5" />
+                    <rect x="435" y="300" width="160" height="10" rx="5" />
+                  </g>
+
+                  <rect x="160" y="375" width="480" height="70" rx="20" fill="rgba(11,18,32,0.05)" stroke="rgba(11,18,32,0.12)" stroke-width="2" />
+                  <g fill="none" stroke="url(#sg)" stroke-width="7" stroke-linecap="round">
+                    <path d="M205 410 H340" />
+                    <path d="M365 410 H535" opacity="0.55" />
+                    <path d="M560 410 H600" opacity="0.35" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>فرآیند کامل: Intake → Feasibility → Scoring → Optimization → Approval</div>
+              <div><a href="https://project.vistapower.ir/" target="_blank" rel="noopener" class="ltr">project.vistapower.ir</a></div>
+            </div>
+          </div>
+          <aside class="notes">
+            خروجی سامانه فقط یک لیست پروژه نیست؛ خروجی، یک فرآیند کامل است: پروژه وارد می‌شود، امکان‌سنجی می‌شود، امتیاز می‌گیرد، با محدودیت‌ها سنجیده می‌شود،
+            در سبد بهینه قرار می‌گیرد و در نهایت تصمیمات همراه با دلیل و شواهد ثبت می‌شوند تا هم برای مدیران قابل اتکا باشد و هم برای ممیزی قابل پیگیری.
+          </aside>
+        </section>
+
+        <!-- Slide 4 -->
+        <section class="vista-slide" data-scheme="data" data-timeline="ذی‌نفعان">
+          <div class="slide-surface">
+            <svg class="watermark" style="color: var(--accent);" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="120" cy="92" r="22" />
+                <path d="M68 186 C78 148, 98 132, 120 132 C142 132, 162 148, 172 186" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="شبکه هوشمند ابتکار ویستا" />
+                <div class="brand__text">
+                  <div class="brand__name">شبکه هوشمند ابتکار ویستا</div>
+                  <div class="brand__meta">ارائه‌دهنده: مسعود بخشی (مدیرعامل)</div>
+                </div>
+              </div>
+              <div class="client">
+                <span>ارائه برای: شرکت برق منطقه‌ای استان سمنان</span>
+                <img src="assets/logos/client.svg" alt="کارفرما" />
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <span class="kicker">طراحی نقش‌محور (<span class="ltr">RBAC</span>)</span>
+                <h2>ذی‌نفعان و نقش‌ها</h2>
+                <ul class="bullets">
+                  <li class="fragment">مدیران ارشد: تصمیم نهایی و پایش KPI</li>
+                  <li class="fragment"><span class="ltr">PMO</span>: مدیریت سبد و فرآیند</li>
+                  <li class="fragment">مالی و بودجه: تحلیل اقتصادی و مستندسازی</li>
+                  <li class="fragment">فنی/بهره‌برداری: امکان‌پذیری و اثر عملیاتی</li>
+                  <li class="fragment">HSE/حقوقی/مناقصات: انطباق و ریسک</li>
+                </ul>
+              </div>
+
+              <div class="slide-visual" aria-hidden="true">
+                <svg class="ill" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="rg" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" style="stop-color: var(--accent); stop-opacity: 0.92" />
+                      <stop offset="1" style="stop-color: var(--accent-2); stop-opacity: 0.92" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect x="140" y="110" width="520" height="380" rx="30" fill="rgba(255,255,255,0.80)" stroke="rgba(11,18,32,0.12)" stroke-width="2" />
+
+                  <g fill="none" stroke="rgba(11,18,32,0.20)" stroke-width="3" stroke-linecap="round">
+                    <path d="M400 220 C340 210, 290 200, 250 180" />
+                    <path d="M400 220 C470 205, 525 195, 560 180" />
+                    <path d="M400 220 C345 265, 300 305, 270 340" />
+                    <path d="M400 220 C455 265, 500 305, 530 340" />
+                    <path d="M400 220 C400 300, 400 355, 400 395" />
+                  </g>
+
+                  <g>
+                    <circle cx="400" cy="220" r="54" fill="rgba(124,58,237,0.10)" stroke="rgba(124,58,237,0.18)" stroke-width="2" />
+                    <circle cx="250" cy="180" r="38" fill="rgba(8,145,178,0.10)" stroke="rgba(8,145,178,0.18)" stroke-width="2" />
+                    <circle cx="560" cy="180" r="38" fill="rgba(16,185,129,0.10)" stroke="rgba(16,185,129,0.18)" stroke-width="2" />
+                    <circle cx="270" cy="340" r="38" fill="rgba(245,158,11,0.10)" stroke="rgba(245,158,11,0.18)" stroke-width="2" />
+                    <circle cx="530" cy="340" r="38" fill="rgba(225,29,72,0.09)" stroke="rgba(225,29,72,0.16)" stroke-width="2" />
+                    <circle cx="400" cy="395" r="38" fill="rgba(11,18,32,0.06)" stroke="rgba(11,18,32,0.14)" stroke-width="2" />
+                  </g>
+
+                  <g fill="url(#rg)">
+                    <circle cx="400" cy="220" r="10" />
+                    <circle cx="250" cy="180" r="8" />
+                    <circle cx="560" cy="180" r="8" />
+                    <circle cx="270" cy="340" r="8" />
+                    <circle cx="530" cy="340" r="8" />
+                    <circle cx="400" cy="395" r="8" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>هر نقش: داده، فرم‌ها و گزارش‌های مرتبط خودش</div>
+              <div><a href="https://project.vistapower.ir/" target="_blank" rel="noopener" class="ltr">project.vistapower.ir</a></div>
+            </div>
+          </div>
+          <aside class="notes">
+            این سامانه نقش‌محور طراحی می‌شود. مدیر ارشد به خروجی و KPI نگاه می‌کند، PMO فرآیند و سبد را مدیریت می‌کند، مالی تحلیل اقتصادی را می‌بیند،
+            فنی اثر و امکان‌پذیری را بررسی می‌کند و واحدهای انطباق و حقوقی هم کنترل‌های لازم را اعمال می‌کنند.
+          </aside>
+        </section>
+
+        <!-- Slide 5 -->
+        <section class="vista-slide" data-scheme="infra" data-timeline="ماژول‌ها">
+          <div class="slide-surface">
+            <svg class="watermark" style="color: var(--accent);" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="56" y="62" width="128" height="116" rx="22" />
+                <path d="M80 98 H160" />
+                <path d="M80 130 H160" opacity="0.75" />
+                <path d="M80 162 H134" opacity="0.55" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="شبکه هوشمند ابتکار ویستا" />
+                <div class="brand__text">
+                  <div class="brand__name">شبکه هوشمند ابتکار ویستا</div>
+                  <div class="brand__meta">ارائه‌دهنده: مسعود بخشی (مدیرعامل)</div>
+                </div>
+              </div>
+              <div class="client">
+                <span>ارائه برای: شرکت برق منطقه‌ای استان سمنان</span>
+                <img src="assets/logos/client.svg" alt="کارفرما" />
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <span class="kicker">ساختار منو: مطابق چرخه تصمیم</span>
+                <h2>ماژول‌ها و منوهای پیشنهادی پنل</h2>
+                <div class="chips">
+                  <span class="chip chip--accent fragment">داشبورد سبد پروژه‌ها</span>
+                  <span class="chip fragment">ثبت/ورود پروژه (Intake)</span>
+                  <span class="chip fragment">امکان‌سنجی چندبعدی</span>
+                  <span class="chip fragment">امتیازدهی و رتبه‌بندی</span>
+                  <span class="chip fragment">انتخاب سبد بهینه</span>
+                  <span class="chip fragment">مدیریت منابع و ظرفیت</span>
+                  <span class="chip fragment">ریسک و وابستگی‌ها</span>
+                  <span class="chip fragment">گردش کار تصویب</span>
+                  <span class="chip fragment">گزارش‌ها و خروجی‌ها</span>
+                  <span class="chip fragment">نقش‌ها و دسترسی‌ها</span>
+                </div>
+                <div class="btnrow">
+                  <a class="btn btn--primary" data-embed-url="https://project.vistapower.ir/" href="#">نمایش منو داخل ارائه</a>
+                  <a class="btn" href="https://project.vistapower.ir/" target="_blank" rel="noopener">باز کردن دمو در تب جدید</a>
+                </div>
+              </div>
+
+              <div class="slide-visual" aria-hidden="true">
+                <svg class="ill" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="mg" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" style="stop-color: var(--accent); stop-opacity: 0.92" />
+                      <stop offset="1" style="stop-color: var(--accent-2); stop-opacity: 0.92" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect x="110" y="110" width="580" height="380" rx="30" fill="rgba(255,255,255,0.82)" stroke="rgba(11,18,32,0.12)" stroke-width="2" />
+                  <rect x="140" y="140" width="170" height="320" rx="20" fill="rgba(29,78,216,0.08)" stroke="rgba(29,78,216,0.18)" stroke-width="2" />
+                  <rect x="330" y="140" width="330" height="150" rx="20" fill="rgba(20,184,166,0.08)" stroke="rgba(20,184,166,0.18)" stroke-width="2" />
+                  <rect x="330" y="310" width="330" height="150" rx="20" fill="rgba(245,158,11,0.06)" stroke="rgba(245,158,11,0.16)" stroke-width="2" />
+
+                  <g fill="rgba(11,18,32,0.46)">
+                    <rect x="165" y="170" width="120" height="12" rx="6" />
+                    <rect x="165" y="202" width="98" height="10" rx="5" opacity="0.75" />
+                    <rect x="165" y="232" width="110" height="10" rx="5" opacity="0.75" />
+                    <rect x="165" y="262" width="90" height="10" rx="5" opacity="0.75" />
+                    <rect x="165" y="292" width="112" height="10" rx="5" opacity="0.75" />
+                    <rect x="165" y="322" width="84" height="10" rx="5" opacity="0.75" />
+                  </g>
+
+                  <g fill="none" stroke="url(#mg)" stroke-width="6" stroke-linecap="round">
+                    <path d="M360 230 H600" />
+                    <path d="M360 255 H520" opacity="0.55" />
+                    <path d="M360 400 H575" />
+                    <path d="M360 425 H500" opacity="0.55" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>دمو: مسیرهای کلیک و منوها قابل نمایش در ارائه</div>
+              <div><a href="https://project.vistapower.ir/" target="_blank" rel="noopener" class="ltr">project.vistapower.ir</a></div>
+            </div>
+          </div>
+          <aside class="notes">
+            در دمو، ساختار سامانه حول چرخه عمر تصمیم می‌چرخد: ورود پروژه، ارزیابی، امتیازدهی، انتخاب سبد، تصویب و گزارش. در نسخه نهایی، هر ماژول در منو قابل
+            دسترسی است و نقش‌ها تعیین می‌کنند چه کسی چه چیزی را می‌بیند و چه چیزی را تایید می‌کند.
+          </aside>
+        </section>
+
+        <!-- Slide 6 -->
+        <section class="vista-slide" data-scheme="data" data-timeline="داشبورد">
+          <div class="slide-surface">
+            <svg class="watermark" style="color: var(--accent);" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M54 178 V122" />
+                <path d="M96 178 V96" />
+                <path d="M138 178 V136" />
+                <path d="M180 178 V70" />
+                <path d="M54 178 H186" opacity="0.6" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="شبکه هوشمند ابتکار ویستا" />
+                <div class="brand__text">
+                  <div class="brand__name">شبکه هوشمند ابتکار ویستا</div>
+                  <div class="brand__meta">ارائه‌دهنده: مسعود بخشی (مدیرعامل)</div>
+                </div>
+              </div>
+              <div class="client">
+                <span>ارائه برای: شرکت برق منطقه‌ای استان سمنان</span>
+                <img src="assets/logos/client.svg" alt="کارفرما" />
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <span class="kicker">۳۰ ثانیه برای تصویر کلان سبد</span>
+                <h2>داشبورد مدیریتی: یک نگاه به کل سبد</h2>
+                <div class="subgrid">
+                  <div class="card fragment">
+                    <div class="card__label">وضعیت پروژه‌ها</div>
+                    <div class="card__value">ورودی / بررسی / تصویب</div>
+                  </div>
+                  <div class="card fragment">
+                    <div class="card__label">بودجه</div>
+                    <div class="card__value">مصرفی <small>+</small> باقی‌مانده</div>
+                  </div>
+                  <div class="card fragment">
+                    <div class="card__label">اثر مورد انتظار</div>
+                    <div class="card__value"><span class="ltr">Benefit</span> / KPI</div>
+                  </div>
+                  <div class="card fragment">
+                    <div class="card__label">ریسک سبد</div>
+                    <div class="card__value">Heatmap / Trend</div>
+                  </div>
+                </div>
+                <ul class="bullets" style="margin-top: 12px;">
+                  <li class="fragment">ظرفیت منابع (Resource Utilization)</li>
+                  <li class="fragment">پروژه‌های نزدیک تصمیم و گلوگاه‌ها</li>
+                </ul>
+              </div>
+
+              <div class="slide-visual" aria-hidden="true">
+                <svg class="ill" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="dg" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" style="stop-color: var(--accent); stop-opacity: 0.92" />
+                      <stop offset="1" style="stop-color: var(--accent-2); stop-opacity: 0.92" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect x="110" y="110" width="580" height="380" rx="30" fill="rgba(255,255,255,0.82)" stroke="rgba(11,18,32,0.12)" stroke-width="2" />
+                  <rect x="150" y="150" width="360" height="140" rx="20" fill="rgba(8,145,178,0.08)" stroke="rgba(8,145,178,0.18)" stroke-width="2" />
+                  <rect x="530" y="150" width="130" height="140" rx="20" fill="rgba(124,58,237,0.08)" stroke="rgba(124,58,237,0.18)" stroke-width="2" />
+                  <rect x="150" y="310" width="510" height="150" rx="20" fill="rgba(11,18,32,0.05)" stroke="rgba(11,18,32,0.12)" stroke-width="2" />
+
+                  <g fill="url(#dg)">
+                    <rect x="175" y="256" width="28" height="20" rx="8" />
+                    <rect x="215" y="230" width="28" height="46" rx="8" opacity="0.9" />
+                    <rect x="255" y="244" width="28" height="32" rx="8" opacity="0.8" />
+                    <rect x="295" y="210" width="28" height="66" rx="8" opacity="0.95" />
+                    <rect x="335" y="238" width="28" height="38" rx="8" opacity="0.75" />
+                    <rect x="375" y="222" width="28" height="54" rx="8" opacity="0.88" />
+                    <rect x="415" y="246" width="28" height="30" rx="8" opacity="0.65" />
+                  </g>
+
+                  <g fill="none" stroke="url(#dg)" stroke-width="8" stroke-linecap="round">
+                    <path d="M570 220 A44 44 0 1 1 602 250" />
+                    <path d="M602 250 A44 44 0 0 1 570 220" opacity="0.25" />
+                  </g>
+
+                  <g fill="none" stroke="rgba(11,18,32,0.22)" stroke-width="3" stroke-linecap="round">
+                    <path d="M180 420 C240 370, 310 362, 380 392 C440 418, 520 405, 630 350" />
+                  </g>
+                  <g fill="url(#dg)">
+                    <circle cx="180" cy="420" r="8" />
+                    <circle cx="310" cy="372" r="8" />
+                    <circle cx="440" cy="418" r="8" />
+                    <circle cx="630" cy="350" r="8" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>داشبورد = تصمیم سریع‌تر، شفاف‌تر و قابل دفاع‌تر</div>
+              <div><a href="https://project.vistapower.ir/" target="_blank" rel="noopener" class="ltr">project.vistapower.ir</a></div>
+            </div>
+          </div>
+          <aside class="notes">
+            داشبورد مدیریتی باید در ۳۰ ثانیه جواب بدهد: چند پروژه در صف داریم، کدام‌ها نزدیک تصویب‌اند، بودجه چقدر درگیر می‌شود، اثر مورد انتظار چیست،
+            منابع پاسخگو هستند یا نه، و ریسک کلی سبد در چه سطحی است.
+
+            سناریوی دمو پیشنهادی:
+            ۱) داشبورد سبد پروژه‌ها (pipeline، بودجه، ظرفیت).
+            ۲) ثبت یک پروژه جدید از Intake.
+            ۳) امکان‌سنجی چندبعدی.
+            ۴) موتور امتیازدهی و سناریوها.
+            ۵) انتخاب سبد بهینه با محدودیت‌ها.
+            ۶) گزارش مدیریتی و خروجی‌ها.
+          </aside>
+        </section>
+
+        <!-- Slide 7 -->
+        <section class="vista-slide" data-scheme="workflow" data-timeline="Intake">
+          <div class="slide-surface">
+            <svg class="watermark" style="color: var(--accent);" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="58" y="58" width="124" height="140" rx="22" />
+                <path d="M82 96 H160" />
+                <path d="M82 126 H152" opacity="0.75" />
+                <path d="M82 156 H140" opacity="0.55" />
+                <path d="M82 186 H120" opacity="0.45" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="شبکه هوشمند ابتکار ویستا" />
+                <div class="brand__text">
+                  <div class="brand__name">شبکه هوشمند ابتکار ویستا</div>
+                  <div class="brand__meta">ارائه‌دهنده: مسعود بخشی (مدیرعامل)</div>
+                </div>
+              </div>
+              <div class="client">
+                <span>ارائه برای: شرکت برق منطقه‌ای استان سمنان</span>
+                <img src="assets/logos/client.svg" alt="کارفرما" />
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <span class="kicker">کیفیت انتخاب از کیفیت ورودی شروع می‌شود</span>
+                <h2>فرم ورود پروژه (Project Intake) چه چیزهایی می‌گیرد؟</h2>
+                <ul class="bullets">
+                  <li class="fragment">عنوان، مالک پروژه، واحد متقاضی</li>
+                  <li class="fragment">شرح مسئله، هدف و خروجی‌ها (Scope/Deliverables)</li>
+                  <li class="fragment">برآورد اولیه زمان و هزینه</li>
+                  <li class="fragment">نیازمندی منابع (نیروی انسانی/پیمانکار/تجهیزات)</li>
+                  <li class="fragment">سطح فوریت، وابستگی‌ها و ریسک‌های اولیه</li>
+                </ul>
+              </div>
+
+              <div class="slide-visual" aria-hidden="true">
+                <svg class="ill" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="ig" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" style="stop-color: var(--accent); stop-opacity: 0.92" />
+                      <stop offset="1" style="stop-color: var(--accent-2); stop-opacity: 0.92" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect x="140" y="105" width="520" height="390" rx="30" fill="rgba(255,255,255,0.82)" stroke="rgba(11,18,32,0.12)" stroke-width="2" />
+                  <rect x="170" y="140" width="460" height="52" rx="16" fill="rgba(15,118,110,0.08)" stroke="rgba(15,118,110,0.18)" stroke-width="2" />
+
+                  <g fill="rgba(11,18,32,0.46)">
+                    <rect x="195" y="158" width="220" height="12" rx="6" />
+                    <rect x="195" y="220" width="180" height="10" rx="5" opacity="0.70" />
+                    <rect x="195" y="250" width="250" height="10" rx="5" opacity="0.70" />
+                    <rect x="195" y="280" width="210" height="10" rx="5" opacity="0.70" />
+                    <rect x="195" y="330" width="240" height="10" rx="5" opacity="0.70" />
+                    <rect x="195" y="360" width="200" height="10" rx="5" opacity="0.70" />
+                    <rect x="195" y="390" width="230" height="10" rx="5" opacity="0.70" />
+                  </g>
+
+                  <g fill="none" stroke="url(#ig)" stroke-width="6" stroke-linecap="round">
+                    <path d="M195 230 H610" opacity="0.55" />
+                    <path d="M195 260 H520" opacity="0.45" />
+                    <path d="M195 290 H560" opacity="0.45" />
+                    <path d="M195 370 H590" opacity="0.35" />
+                    <path d="M195 400 H540" opacity="0.35" />
+                  </g>
+
+                  <g>
+                    <rect x="470" y="430" width="160" height="44" rx="14" fill="rgba(163,230,53,0.14)" stroke="rgba(163,230,53,0.28)" stroke-width="2" />
+                    <rect x="290" y="430" width="160" height="44" rx="14" fill="rgba(11,18,32,0.06)" stroke="rgba(11,18,32,0.14)" stroke-width="2" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>ورودی استاندارد = پروژه‌های قابل مقایسه</div>
+              <div><a href="https://project.vistapower.ir/" target="_blank" rel="noopener" class="ltr">project.vistapower.ir</a></div>
+            </div>
+          </div>
+          <aside class="notes">
+            کیفیت انتخاب پروژه از کیفیت ورودی شروع می‌شود. فرم ورود پروژه باید شفاف و استاندارد باشد: هدف، محدوده، برآورد اولیه، منابع و وابستگی‌ها. این باعث
+            می‌شود پروژه‌ها قابل مقایسه شوند و از همان ابتدا داده مناسب برای ارزیابی داشته باشیم.
+          </aside>
+        </section>
+
+        <!-- Slide 8 -->
+        <section class="vista-slide" data-scheme="data" data-timeline="امکان‌سنجی">
+          <div class="slide-surface">
+            <svg class="watermark" style="color: var(--accent);" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M120 52 L170 90 L150 150 L90 150 L70 90 Z" />
+                <path d="M120 52 V150" opacity="0.55" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="شبکه هوشمند ابتکار ویستا" />
+                <div class="brand__text">
+                  <div class="brand__name">شبکه هوشمند ابتکار ویستا</div>
+                  <div class="brand__meta">ارائه‌دهنده: مسعود بخشی (مدیرعامل)</div>
+                </div>
+              </div>
+              <div class="client">
+                <span>ارائه برای: شرکت برق منطقه‌ای استان سمنان</span>
+                <img src="assets/logos/client.svg" alt="کارفرما" />
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <span class="kicker">ارزیابی چندمعیاره (<span class="ltr">MCDA</span>)</span>
+                <h2>امکان‌سنجی چندبعدی: دقیقاً چه ابعادی؟</h2>
+                <ul class="bullets">
+                  <li class="fragment">فنی (<span class="ltr">Technical Feasibility</span>)</li>
+                  <li class="fragment">اقتصادی/مالی (<span class="ltr">Economic / Financial</span>)</li>
+                  <li class="fragment">عملیاتی (<span class="ltr">Operational</span>)</li>
+                  <li class="fragment">انطباق/حقوقی/مقرراتی (<span class="ltr">Compliance</span>)</li>
+                  <li class="fragment">HSE (ایمنی و محیط زیست)</li>
+                  <li class="fragment">ریسک و عدم‌قطعیت (<span class="ltr">Risk &amp; Uncertainty</span>)</li>
+                </ul>
+              </div>
+
+              <div class="slide-visual" aria-hidden="true">
+                <svg class="ill" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="fg" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" style="stop-color: var(--accent); stop-opacity: 0.92" />
+                      <stop offset="1" style="stop-color: var(--accent-2); stop-opacity: 0.92" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect x="140" y="110" width="520" height="380" rx="30" fill="rgba(255,255,255,0.82)" stroke="rgba(11,18,32,0.12)" stroke-width="2" />
+
+                  <g fill="none" stroke="rgba(11,18,32,0.16)" stroke-width="2">
+                    <polygon points="400,150 520,205 500,340 400,420 300,340 280,205" />
+                    <polygon points="400,185 490,225 476,330 400,385 324,330 310,225" opacity="0.7" />
+                    <polygon points="400,220 460,246 452,320 400,350 348,320 340,246" opacity="0.55" />
+                  </g>
+
+                  <polygon points="400,170 510,230 470,352 400,392 330,332 310,240" fill="rgba(8,145,178,0.10)" stroke="url(#fg)" stroke-width="4" />
+
+                  <g fill="url(#fg)">
+                    <circle cx="400" cy="170" r="7" />
+                    <circle cx="510" cy="230" r="7" />
+                    <circle cx="470" cy="352" r="7" />
+                    <circle cx="400" cy="392" r="7" />
+                    <circle cx="330" cy="332" r="7" />
+                    <circle cx="310" cy="240" r="7" />
+                  </g>
+
+                  <g fill="rgba(11,18,32,0.52)">
+                    <rect x="200" y="470" width="120" height="10" rx="5" opacity="0.65" />
+                    <rect x="340" y="470" width="120" height="10" rx="5" opacity="0.65" />
+                    <rect x="480" y="470" width="120" height="10" rx="5" opacity="0.65" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>تصمیم کامل = جمع‌بندی همه ابعاد امکان‌سنجی</div>
+              <div><a href="https://project.vistapower.ir/" target="_blank" rel="noopener" class="ltr">project.vistapower.ir</a></div>
+            </div>
+          </div>
+          <aside class="notes">
+            این سامانه امکان‌سنجی را فقط مالی نمی‌بیند. پروژه ممکن است سودآور باشد اما عملیاتی نباشد، یا فنی باشد اما ریسک انطباق داشته باشد. ما ارزیابی چندبعدی
+            انجام می‌دهیم تا تصمیم نهایی کامل و قابل دفاع باشد.
+          </aside>
+        </section>
+
+        <!-- Slide 9 -->
+        <section class="vista-slide" data-scheme="strategy" data-timeline="امتیازدهی">
+          <div class="slide-surface">
+            <svg class="watermark" style="color: var(--accent);" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M60 170 H180" />
+                <path d="M60 130 H150" />
+                <path d="M60 90 H132" />
+                <path d="M182 170 L200 152" />
+                <path d="M182 170 L200 188" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="شبکه هوشمند ابتکار ویستا" />
+                <div class="brand__text">
+                  <div class="brand__name">شبکه هوشمند ابتکار ویستا</div>
+                  <div class="brand__meta">ارائه‌دهنده: مسعود بخشی (مدیرعامل)</div>
+                </div>
+              </div>
+              <div class="client">
+                <span>ارائه برای: شرکت برق منطقه‌ای استان سمنان</span>
+                <img src="assets/logos/client.svg" alt="کارفرما" />
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <span class="kicker">شفافیت دلیل امتیاز (<span class="ltr">Explainability</span>)</span>
+                <h2>موتور امتیازدهی (Scoring): تصمیم‌گیری قابل دفاع</h2>
+                <ul class="bullets">
+                  <li class="fragment">مدل امتیازدهی وزنی (<span class="ltr">Weighted Scoring</span>)</li>
+                  <li class="fragment">معیارها و وزن‌ها قابل تنظیم توسط سازمان</li>
+                  <li class="fragment">سناریوهای <span class="ltr">What-if</span> (بودجه/راهبرد/ظرفیت)</li>
+                  <li class="fragment">ثبت «چرا» برای هر رتبه (قابل ممیزی)</li>
+                </ul>
+              </div>
+
+              <div class="slide-visual" aria-hidden="true">
+                <svg class="ill" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="wg" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" style="stop-color: var(--accent); stop-opacity: 0.92" />
+                      <stop offset="1" style="stop-color: var(--accent-2); stop-opacity: 0.92" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect x="130" y="110" width="540" height="380" rx="30" fill="rgba(255,255,255,0.82)" stroke="rgba(11,18,32,0.12)" stroke-width="2" />
+
+                  <g fill="none" stroke="rgba(11,18,32,0.16)" stroke-width="2">
+                    <rect x="165" y="150" width="470" height="58" rx="18" />
+                    <rect x="165" y="228" width="470" height="58" rx="18" opacity="0.85" />
+                    <rect x="165" y="306" width="470" height="58" rx="18" opacity="0.7" />
+                  </g>
+
+                  <g fill="url(#wg)">
+                    <rect x="185" y="168" width="340" height="22" rx="11" />
+                    <rect x="185" y="246" width="290" height="22" rx="11" opacity="0.9" />
+                    <rect x="185" y="324" width="230" height="22" rx="11" opacity="0.75" />
+                  </g>
+
+                  <g fill="rgba(11,18,32,0.50)">
+                    <rect x="540" y="171" width="76" height="16" rx="8" />
+                    <rect x="505" y="249" width="110" height="16" rx="8" opacity="0.75" />
+                    <rect x="455" y="327" width="160" height="16" rx="8" opacity="0.65" />
+                  </g>
+
+                  <g fill="none" stroke="url(#wg)" stroke-width="6" stroke-linecap="round">
+                    <path d="M210 410 H600" opacity="0.35" />
+                    <path d="M210 440 H520" opacity="0.25" />
+                  </g>
+
+                  <g fill="rgba(11,18,32,0.42)">
+                    <rect x="210" y="388" width="170" height="14" rx="7" />
+                    <rect x="210" y="418" width="210" height="12" rx="6" opacity="0.75" />
+                    <rect x="210" y="446" width="150" height="12" rx="6" opacity="0.65" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>امتیازدهی = رتبه‌بندی شفاف و قابل دفاع</div>
+              <div><a href="https://project.vistapower.ir/" target="_blank" rel="noopener" class="ltr">project.vistapower.ir</a></div>
+            </div>
+          </div>
+          <aside class="notes">
+            برای اینکه تصمیم قابل دفاع باشد، باید روشن باشد چرا یک پروژه بالاتر آمده. مدل امتیازدهی وزنی این امکان را می‌دهد که معیارهای سازمان تعیین شود و وزن‌ها
+            قابل تنظیم باشد. همچنین سناریوها قابل بررسی‌اند؛ مثلاً اگر بودجه کمتر شد یا اولویت راهبردی تغییر کرد، سبد پروژه‌ها چگونه تغییر می‌کند.
+          </aside>
+        </section>
+
+        <!-- Slide 10 -->
+        <section class="vista-slide" data-scheme="finance" data-timeline="اقتصادی">
+          <div class="slide-surface">
+            <svg class="watermark" style="color: var(--accent);" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M64 174 V90" />
+                <path d="M64 174 H186" opacity="0.6" />
+                <path d="M84 150 L112 126 L138 146 L176 96" />
+              </g>
+              <g fill="currentColor">
+                <circle cx="84" cy="150" r="7" />
+                <circle cx="112" cy="126" r="7" />
+                <circle cx="138" cy="146" r="7" />
+                <circle cx="176" cy="96" r="7" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="شبکه هوشمند ابتکار ویستا" />
+                <div class="brand__text">
+                  <div class="brand__name">شبکه هوشمند ابتکار ویستا</div>
+                  <div class="brand__meta">ارائه‌دهنده: مسعود بخشی (مدیرعامل)</div>
+                </div>
+              </div>
+              <div class="client">
+                <span>ارائه برای: شرکت برق منطقه‌ای استان سمنان</span>
+                <img src="assets/logos/client.svg" alt="کارفرما" />
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <span class="kicker">خروجی استاندارد مالی</span>
+                <h2>تحلیل اقتصادی: شفاف و قابل ممیزی</h2>
+                <ul class="bullets">
+                  <li class="fragment">هزینه‌های <span class="ltr">CAPEX / OPEX</span></li>
+                  <li class="fragment">منافع قابل اندازه‌گیری (کاهش خاموشی/تلفات/هزینه تعمیرات)</li>
+                  <li class="fragment">شاخص‌ها: <span class="ltr">ROI</span>، دوره بازگشت، تحلیل حساسیت</li>
+                  <li class="fragment">ثبت فرضیات و مستندات مالی (Audit Trail)</li>
+                </ul>
+              </div>
+
+              <div class="slide-visual" aria-hidden="true">
+                <svg class="ill" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="eg" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" style="stop-color: var(--accent); stop-opacity: 0.92" />
+                      <stop offset="1" style="stop-color: var(--accent-2); stop-opacity: 0.92" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect x="130" y="110" width="540" height="380" rx="30" fill="rgba(255,255,255,0.82)" stroke="rgba(11,18,32,0.12)" stroke-width="2" />
+                  <rect x="160" y="150" width="480" height="210" rx="22" fill="rgba(5,150,105,0.08)" stroke="rgba(5,150,105,0.18)" stroke-width="2" />
+
+                  <g fill="url(#eg)">
+                    <rect x="190" y="320" width="34" height="28" rx="10" opacity="0.7" />
+                    <rect x="236" y="290" width="34" height="58" rx="10" opacity="0.8" />
+                    <rect x="282" y="305" width="34" height="43" rx="10" opacity="0.75" />
+                    <rect x="328" y="270" width="34" height="78" rx="10" opacity="0.9" />
+                    <rect x="374" y="248" width="34" height="100" rx="10" opacity="0.95" />
+                    <rect x="420" y="262" width="34" height="86" rx="10" opacity="0.9" />
+                    <rect x="466" y="230" width="34" height="118" rx="10" opacity="0.95" />
+                    <rect x="512" y="250" width="34" height="98" rx="10" opacity="0.9" />
+                    <rect x="558" y="212" width="34" height="136" rx="10" opacity="0.95" />
+                  </g>
+
+                  <g fill="none" stroke="rgba(11,18,32,0.20)" stroke-width="3" stroke-linecap="round">
+                    <path d="M190 360 H592" />
+                  </g>
+
+                  <rect x="160" y="385" width="480" height="80" rx="22" fill="rgba(2,132,199,0.06)" stroke="rgba(2,132,199,0.16)" stroke-width="2" />
+                  <g fill="rgba(11,18,32,0.46)">
+                    <rect x="190" y="410" width="160" height="12" rx="6" />
+                    <rect x="190" y="438" width="220" height="10" rx="5" opacity="0.75" />
+                    <rect x="470" y="410" width="140" height="12" rx="6" opacity="0.65" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>ثبت فرضیات = ممیزی‌پذیری تصمیم</div>
+              <div><a href="https://project.vistapower.ir/" target="_blank" rel="noopener" class="ltr">project.vistapower.ir</a></div>
+            </div>
+          </div>
+          <aside class="notes">
+            در بخش اقتصادی، هدف این است که فرضیات و اعداد شفاف باشند. CAPEX و OPEX مشخص می‌شود، منافع قابل اندازه‌گیری تعریف می‌شود و تحلیل حساسیت انجام می‌شود.
+            نکته مهم این است که فرضیات ثبت می‌شوند تا بعداً هم قابل بررسی و ممیزی باشند.
+          </aside>
+        </section>
+
+        <!-- Slide 11 -->
+        <section class="vista-slide" data-scheme="risk" data-timeline="ریسک">
+          <div class="slide-surface">
+            <svg class="watermark" style="color: var(--accent);" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="64" y="66" width="112" height="112" rx="20" />
+                <path d="M64 118 H176" />
+                <path d="M120 66 V178" opacity="0.7" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="شبکه هوشمند ابتکار ویستا" />
+                <div class="brand__text">
+                  <div class="brand__name">شبکه هوشمند ابتکار ویستا</div>
+                  <div class="brand__meta">ارائه‌دهنده: مسعود بخشی (مدیرعامل)</div>
+                </div>
+              </div>
+              <div class="client">
+                <span>ارائه برای: شرکت برق منطقه‌ای استان سمنان</span>
+                <img src="assets/logos/client.svg" alt="کارفرما" />
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <span class="kicker">از فرم تا نقشه حرارتی</span>
+                <h2>مدیریت ریسک: پروژه‌های «قابل انجام»</h2>
+                <ul class="bullets">
+                  <li class="fragment">ثبت ریسک‌ها: فنی/زمان/هزینه/تامین/امنیت</li>
+                  <li class="fragment">احتمال × اثر = سطح ریسک</li>
+                  <li class="fragment">برنامه کاهش ریسک (<span class="ltr">Mitigation</span>)</li>
+                  <li class="fragment">ریسک باقی‌مانده (<span class="ltr">Residual Risk</span>) و اثر روی سبد</li>
+                </ul>
+              </div>
+
+              <div class="slide-visual" aria-hidden="true">
+                <svg class="ill" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="hg" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" style="stop-color: var(--accent); stop-opacity: 0.92" />
+                      <stop offset="1" style="stop-color: var(--accent-2); stop-opacity: 0.92" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect x="140" y="110" width="520" height="380" rx="30" fill="rgba(255,255,255,0.82)" stroke="rgba(11,18,32,0.12)" stroke-width="2" />
+                  <rect x="180" y="150" width="440" height="300" rx="22" fill="rgba(11,18,32,0.04)" stroke="rgba(11,18,32,0.12)" stroke-width="2" />
+
+                  <g>
+                    <!-- 5x5 heatmap -->
+                    <g transform="translate(215 185)">
+                      <rect x="0" y="0" width="70" height="46" rx="10" fill="rgba(34,197,94,0.14)" stroke="rgba(34,197,94,0.22)" />
+                      <rect x="80" y="0" width="70" height="46" rx="10" fill="rgba(34,197,94,0.12)" stroke="rgba(34,197,94,0.20)" />
+                      <rect x="160" y="0" width="70" height="46" rx="10" fill="rgba(245,158,11,0.14)" stroke="rgba(245,158,11,0.22)" />
+                      <rect x="240" y="0" width="70" height="46" rx="10" fill="rgba(245,158,11,0.12)" stroke="rgba(245,158,11,0.20)" />
+                      <rect x="320" y="0" width="70" height="46" rx="10" fill="rgba(220,38,38,0.14)" stroke="rgba(220,38,38,0.24)" />
+
+                      <rect x="0" y="58" width="70" height="46" rx="10" fill="rgba(34,197,94,0.12)" stroke="rgba(34,197,94,0.20)" />
+                      <rect x="80" y="58" width="70" height="46" rx="10" fill="rgba(245,158,11,0.14)" stroke="rgba(245,158,11,0.22)" />
+                      <rect x="160" y="58" width="70" height="46" rx="10" fill="rgba(245,158,11,0.12)" stroke="rgba(245,158,11,0.20)" />
+                      <rect x="240" y="58" width="70" height="46" rx="10" fill="rgba(220,38,38,0.14)" stroke="rgba(220,38,38,0.24)" />
+                      <rect x="320" y="58" width="70" height="46" rx="10" fill="rgba(220,38,38,0.12)" stroke="rgba(220,38,38,0.22)" />
+
+                      <rect x="0" y="116" width="70" height="46" rx="10" fill="rgba(245,158,11,0.12)" stroke="rgba(245,158,11,0.20)" />
+                      <rect x="80" y="116" width="70" height="46" rx="10" fill="rgba(245,158,11,0.14)" stroke="rgba(245,158,11,0.22)" />
+                      <rect x="160" y="116" width="70" height="46" rx="10" fill="rgba(220,38,38,0.14)" stroke="rgba(220,38,38,0.24)" />
+                      <rect x="240" y="116" width="70" height="46" rx="10" fill="rgba(220,38,38,0.12)" stroke="rgba(220,38,38,0.22)" />
+                      <rect x="320" y="116" width="70" height="46" rx="10" fill="rgba(220,38,38,0.16)" stroke="rgba(220,38,38,0.26)" />
+
+                      <rect x="0" y="174" width="70" height="46" rx="10" fill="rgba(245,158,11,0.10)" stroke="rgba(245,158,11,0.18)" />
+                      <rect x="80" y="174" width="70" height="46" rx="10" fill="rgba(220,38,38,0.12)" stroke="rgba(220,38,38,0.22)" />
+                      <rect x="160" y="174" width="70" height="46" rx="10" fill="rgba(220,38,38,0.14)" stroke="rgba(220,38,38,0.24)" />
+                      <rect x="240" y="174" width="70" height="46" rx="10" fill="rgba(220,38,38,0.16)" stroke="rgba(220,38,38,0.26)" />
+                      <rect x="320" y="174" width="70" height="46" rx="10" fill="rgba(220,38,38,0.18)" stroke="rgba(220,38,38,0.28)" />
+                    </g>
+                  </g>
+
+                  <g fill="none" stroke="url(#hg)" stroke-width="6" stroke-linecap="round">
+                    <path d="M210 470 H520" opacity="0.35" />
+                    <path d="M210 496 H440" opacity="0.25" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>ریسک بالا = تصمیم آگاهانه یا حذف از سبد</div>
+              <div><a href="https://project.vistapower.ir/" target="_blank" rel="noopener" class="ltr">project.vistapower.ir</a></div>
+            </div>
+          </div>
+          <aside class="notes">
+            این بخش برای این است که پروژه‌ها فقط جذاب نباشند، بلکه قابل انجام باشند. ریسک‌ها ثبت می‌شوند، احتمال و اثر مشخص می‌شود، و برای ریسک‌های جدی برنامه کاهش
+            تعریف می‌شود. در انتخاب سبد، ریسک پروژه و ریسک کلی سبد لحاظ می‌گردد.
+          </aside>
+        </section>
+
+        <!-- Slide 12 -->
+        <section class="vista-slide" data-scheme="infra" data-timeline="بهینه‌سازی">
+          <div class="slide-surface">
+            <svg class="watermark" style="color: var(--accent);" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M64 170 C86 126, 112 110, 140 114 C168 118, 182 96, 192 70" />
+                <path d="M64 170 H192" opacity="0.5" />
+                <path d="M64 170 V70" opacity="0.3" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="شبکه هوشمند ابتکار ویستا" />
+                <div class="brand__text">
+                  <div class="brand__name">شبکه هوشمند ابتکار ویستا</div>
+                  <div class="brand__meta">ارائه‌دهنده: مسعود بخشی (مدیرعامل)</div>
+                </div>
+              </div>
+              <div class="client">
+                <span>ارائه برای: شرکت برق منطقه‌ای استان سمنان</span>
+                <img src="assets/logos/client.svg" alt="کارفرما" />
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <span class="kicker">نقطه تمایز اصلی سامانه</span>
+                <h2>انتخاب سبد بهینه (Portfolio Optimization)</h2>
+                <ul class="bullets">
+                  <li class="fragment">محدودیت‌ها: بودجه، نیروی انسانی، زمان، تجهیزات</li>
+                  <li class="fragment">وابستگی‌ها و تقدم و تأخر بین پروژه‌ها</li>
+                  <li class="fragment">حداکثر منفعت با حداقل ریسک/هزینه (Trade-off)</li>
+                  <li class="fragment">اسلایدرهای سناریو (<span class="ltr">What-if Controls</span>)</li>
+                </ul>
+              </div>
+
+              <div class="slide-visual" aria-hidden="true">
+                <svg class="ill" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="og" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" style="stop-color: var(--accent); stop-opacity: 0.92" />
+                      <stop offset="1" style="stop-color: var(--accent-2); stop-opacity: 0.92" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect x="120" y="110" width="560" height="380" rx="30" fill="rgba(255,255,255,0.82)" stroke="rgba(11,18,32,0.12)" stroke-width="2" />
+                  <rect x="150" y="150" width="260" height="300" rx="22" fill="rgba(29,78,216,0.06)" stroke="rgba(29,78,216,0.16)" stroke-width="2" />
+                  <rect x="430" y="150" width="220" height="160" rx="22" fill="rgba(20,184,166,0.06)" stroke="rgba(20,184,166,0.16)" stroke-width="2" />
+                  <rect x="430" y="330" width="220" height="120" rx="22" fill="rgba(245,158,11,0.06)" stroke="rgba(245,158,11,0.16)" stroke-width="2" />
+
+                  <g fill="rgba(11,18,32,0.42)">
+                    <rect x="180" y="182" width="180" height="12" rx="6" />
+                    <rect x="180" y="214" width="160" height="10" rx="5" opacity="0.75" />
+                    <rect x="180" y="246" width="170" height="10" rx="5" opacity="0.75" />
+                    <rect x="180" y="278" width="148" height="10" rx="5" opacity="0.75" />
+                    <rect x="180" y="310" width="166" height="10" rx="5" opacity="0.75" />
+                    <rect x="180" y="342" width="140" height="10" rx="5" opacity="0.75" />
+                  </g>
+
+                  <g fill="url(#og)">
+                    <circle cx="165" cy="188" r="8" />
+                    <circle cx="165" cy="220" r="8" opacity="0.85" />
+                    <circle cx="165" cy="252" r="8" opacity="0.75" />
+                    <circle cx="165" cy="284" r="8" opacity="0.65" />
+                    <circle cx="165" cy="316" r="8" opacity="0.55" />
+                  </g>
+
+                  <g fill="none" stroke="url(#og)" stroke-width="8" stroke-linecap="round">
+                    <path d="M455 220 H620" />
+                    <path d="M455 390 H590" opacity="0.65" />
+                  </g>
+                  <g fill="rgba(11,18,32,0.52)">
+                    <rect x="455" y="198" width="120" height="12" rx="6" />
+                    <rect x="455" y="368" width="160" height="12" rx="6" opacity="0.75" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>سبد بهینه = بیشترین اثر با منابع محدود</div>
+              <div><a href="https://project.vistapower.ir/" target="_blank" rel="noopener" class="ltr">project.vistapower.ir</a></div>
+            </div>
+          </div>
+          <aside class="notes">
+            اینجا نقطه تمایز اصلی است: به جای اینکه پروژه‌ها جداگانه تصویب شوند، سبد بهینه ساخته می‌شود. یعنی با محدودیت‌های واقعی سازمان مثل بودجه و ظرفیت نیرو و
+            زمان‌بندی و وابستگی‌ها، بهترین ترکیب انتخاب می‌شود. این همان چیزی است که در تصمیم‌گیری‌های سرمایه‌گذاری سازمانی لازم داریم.
+          </aside>
+        </section>
+
+        <!-- Slide 13 -->
+        <section class="vista-slide" data-scheme="workflow" data-timeline="Workflow">
+          <div class="slide-surface">
+            <svg class="watermark" style="color: var(--accent);" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="44" y="74" width="72" height="56" rx="16" />
+                <rect x="124" y="74" width="72" height="56" rx="16" opacity="0.75" />
+                <rect x="84" y="142" width="72" height="56" rx="16" opacity="0.55" />
+                <path d="M116 102 H124" />
+                <path d="M80 130 L108 142" opacity="0.75" />
+                <path d="M160 130 L132 142" opacity="0.75" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="شبکه هوشمند ابتکار ویستا" />
+                <div class="brand__text">
+                  <div class="brand__name">شبکه هوشمند ابتکار ویستا</div>
+                  <div class="brand__meta">ارائه‌دهنده: مسعود بخشی (مدیرعامل)</div>
+                </div>
+              </div>
+              <div class="client">
+                <span>ارائه برای: شرکت برق منطقه‌ای استان سمنان</span>
+                <img src="assets/logos/client.svg" alt="کارفرما" />
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <span class="kicker">Audit Trail از ابتدا تا انتها</span>
+                <h2>گردش کار تصویب و کمیته‌ها (Workflow)</h2>
+                <ul class="bullets">
+                  <li class="fragment">مراحل: ثبت → بررسی → تکمیل → امتیازدهی → کمیته → تصویب</li>
+                  <li class="fragment">نقش‌ها: پیشنهاددهنده، ارزیاب، مدیر، کمیته</li>
+                  <li class="fragment">اعلان‌ها و پیگیری وضعیت</li>
+                  <li class="fragment">ثبت مسیر تصمیم و تاریخچه تغییرات</li>
+                </ul>
+              </div>
+
+              <div class="slide-visual" aria-hidden="true">
+                <svg class="ill" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="wf" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" style="stop-color: var(--accent); stop-opacity: 0.92" />
+                      <stop offset="1" style="stop-color: var(--accent-2); stop-opacity: 0.92" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect x="120" y="120" width="560" height="360" rx="30" fill="rgba(255,255,255,0.82)" stroke="rgba(11,18,32,0.12)" stroke-width="2" />
+
+                  <g>
+                    <rect x="170" y="180" width="150" height="70" rx="18" fill="rgba(15,118,110,0.09)" stroke="rgba(15,118,110,0.18)" stroke-width="2" />
+                    <rect x="340" y="180" width="150" height="70" rx="18" fill="rgba(163,230,53,0.10)" stroke="rgba(163,230,53,0.20)" stroke-width="2" />
+                    <rect x="510" y="180" width="150" height="70" rx="18" fill="rgba(2,132,199,0.07)" stroke="rgba(2,132,199,0.16)" stroke-width="2" />
+
+                    <rect x="255" y="280" width="160" height="70" rx="18" fill="rgba(245,158,11,0.09)" stroke="rgba(245,158,11,0.18)" stroke-width="2" />
+                    <rect x="445" y="280" width="160" height="70" rx="18" fill="rgba(225,29,72,0.07)" stroke="rgba(225,29,72,0.16)" stroke-width="2" />
+                  </g>
+
+                  <g fill="none" stroke="rgba(11,18,32,0.22)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M320 215 H340" />
+                    <path d="M490 215 H510" />
+                    <path d="M415 250 V280" />
+                    <path d="M585 250 V280" />
+                    <path d="M415 315 H445" />
+                  </g>
+
+                  <g fill="url(#wf)">
+                    <circle cx="330" cy="215" r="7" />
+                    <circle cx="500" cy="215" r="7" />
+                    <circle cx="415" cy="268" r="7" />
+                    <circle cx="585" cy="268" r="7" />
+                    <circle cx="430" cy="315" r="7" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>Workflow = سرعت تصمیم + کاهش اختلاف + ممیزی‌پذیری</div>
+              <div><a href="https://project.vistapower.ir/" target="_blank" rel="noopener" class="ltr">project.vistapower.ir</a></div>
+            </div>
+          </div>
+          <aside class="notes">
+            برای اینکه فرآیند قابل اتکا باشد، Workflow لازم است. هر پروژه وضعیت دارد، مسئول دارد، تاریخچه دارد و هر تصمیم ثبت می‌شود. این باعث می‌شود هم سرعت تصمیم
+            بالا برود، هم اختلاف‌ها کم شود، هم بعداً بتوانیم دقیق بگوییم چرا یک پروژه تصویب یا رد شده است.
+          </aside>
+        </section>
+
+        <!-- Slide 14 -->
+        <section class="vista-slide" data-scheme="data" data-timeline="گزارش‌ها">
+          <div class="slide-surface">
+            <svg class="watermark" style="color: var(--accent);" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="70" y="58" width="100" height="140" rx="22" />
+                <path d="M92 100 H148" />
+                <path d="M92 130 H148" opacity="0.75" />
+                <path d="M92 160 H132" opacity="0.55" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="شبکه هوشمند ابتکار ویستا" />
+                <div class="brand__text">
+                  <div class="brand__name">شبکه هوشمند ابتکار ویستا</div>
+                  <div class="brand__meta">ارائه‌دهنده: مسعود بخشی (مدیرعامل)</div>
+                </div>
+              </div>
+              <div class="client">
+                <span>ارائه برای: شرکت برق منطقه‌ای استان سمنان</span>
+                <img src="assets/logos/client.svg" alt="کارفرما" />
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <span class="kicker">خروجی مدیرپسند</span>
+                <h2>گزارش‌ها و خروجی‌ها</h2>
+                <ul class="bullets">
+                  <li class="fragment">گزارش رتبه‌بندی پروژه‌ها + دلایل امتیاز</li>
+                  <li class="fragment">گزارش سبد پیشنهادی (Portfolio Proposal)</li>
+                  <li class="fragment">گزارش بودجه و منابع (Capacity/Budget)</li>
+                  <li class="fragment">گزارش ریسک سبد و پروژه‌ها</li>
+                  <li class="fragment">خروجی <span class="ltr">PDF/Excel</span> و داشبورد تعاملی</li>
+                </ul>
+              </div>
+
+              <div class="slide-visual" aria-hidden="true">
+                <svg class="ill" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="rep" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" style="stop-color: var(--accent); stop-opacity: 0.92" />
+                      <stop offset="1" style="stop-color: var(--accent-2); stop-opacity: 0.92" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect x="130" y="110" width="540" height="380" rx="30" fill="rgba(255,255,255,0.82)" stroke="rgba(11,18,32,0.12)" stroke-width="2" />
+
+                  <g>
+                    <rect x="175" y="150" width="200" height="260" rx="22" fill="rgba(124,58,237,0.08)" stroke="rgba(124,58,237,0.18)" stroke-width="2" />
+                    <rect x="405" y="150" width="220" height="120" rx="22" fill="rgba(8,145,178,0.08)" stroke="rgba(8,145,178,0.18)" stroke-width="2" />
+                    <rect x="405" y="290" width="220" height="120" rx="22" fill="rgba(16,185,129,0.08)" stroke="rgba(16,185,129,0.18)" stroke-width="2" />
+                  </g>
+
+                  <g fill="rgba(11,18,32,0.46)">
+                    <rect x="200" y="182" width="150" height="12" rx="6" />
+                    <rect x="200" y="212" width="120" height="10" rx="5" opacity="0.75" />
+                    <rect x="200" y="240" width="140" height="10" rx="5" opacity="0.75" />
+                    <rect x="200" y="268" width="110" height="10" rx="5" opacity="0.75" />
+                  </g>
+
+                  <g fill="url(#rep)">
+                    <rect x="430" y="182" width="170" height="18" rx="9" />
+                    <rect x="430" y="214" width="120" height="18" rx="9" opacity="0.85" />
+                    <rect x="430" y="320" width="150" height="18" rx="9" />
+                    <rect x="430" y="352" width="90" height="18" rx="9" opacity="0.85" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>گزارش = تصمیم + دلیل + مستندات</div>
+              <div><a href="https://project.vistapower.ir/" target="_blank" rel="noopener" class="ltr">project.vistapower.ir</a></div>
+            </div>
+          </div>
+          <aside class="notes">
+            خروجی‌ها باید برای مدیران قابل استفاده باشند. رتبه‌بندی به همراه دلیل، سبد پیشنهادی با محدودیت‌ها، گزارش بودجه و منابع و گزارش ریسک، هم به شکل داشبورد
+            و هم خروجی فایل استاندارد تولید می‌شود.
+          </aside>
+        </section>
+
+        <!-- Slide 15 -->
+        <section class="vista-slide" data-scheme="infra" data-timeline="داده‌های لازم">
+          <div class="slide-surface">
+            <svg class="watermark" style="color: var(--accent);" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="120" cy="76" rx="56" ry="22" />
+                <path d="M64 76 V162 C64 174, 90 186, 120 186 C150 186, 176 174, 176 162 V76" />
+                <path d="M64 120 C64 132, 90 144, 120 144 C150 144, 176 132, 176 120" opacity="0.6" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="شبکه هوشمند ابتکار ویستا" />
+                <div class="brand__text">
+                  <div class="brand__name">شبکه هوشمند ابتکار ویستا</div>
+                  <div class="brand__meta">ارائه‌دهنده: مسعود بخشی (مدیرعامل)</div>
+                </div>
+              </div>
+              <div class="client">
+                <span>ارائه برای: شرکت برق منطقه‌ای استان سمنان</span>
+                <img src="assets/logos/client.svg" alt="کارفرما" />
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <span class="kicker">شرط دقت در تصمیم</span>
+                <h2>داده‌های لازم برای اجرای واقعی در برق منطقه‌ای</h2>
+                <ul class="bullets">
+                  <li class="fragment">بانک پروژه‌های قبلی (تاریخچه هزینه/زمان/نتایج)</li>
+                  <li class="fragment">بودجه مصوب و برنامه‌های سالانه</li>
+                  <li class="fragment">ظرفیت منابع انسانی (تخصص/دسترس‌پذیری)</li>
+                  <li class="fragment">دارایی‌ها و نیازهای شبکه (اتصال به Asset/CMMS در صورت وجود)</li>
+                  <li class="fragment">تدارکات/مناقصات (زمان تامین/ریسک تامین)</li>
+                  <li class="fragment">شاخص‌های عملکرد شبکه برای سنجش منفعت</li>
+                </ul>
+              </div>
+
+              <div class="slide-visual" aria-hidden="true">
+                <svg class="ill" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="db" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" style="stop-color: var(--accent); stop-opacity: 0.92" />
+                      <stop offset="1" style="stop-color: var(--accent-2); stop-opacity: 0.92" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect x="140" y="110" width="520" height="380" rx="30" fill="rgba(255,255,255,0.82)" stroke="rgba(11,18,32,0.12)" stroke-width="2" />
+
+                  <g>
+                    <ellipse cx="400" cy="190" rx="120" ry="46" fill="rgba(29,78,216,0.08)" stroke="rgba(29,78,216,0.18)" stroke-width="2" />
+                    <path d="M280 190 V330 C280 356, 334 378, 400 378 C466 378, 520 356, 520 330 V190" fill="rgba(29,78,216,0.05)" stroke="rgba(29,78,216,0.18)" stroke-width="2" />
+                    <path d="M280 250 C280 276, 334 298, 400 298 C466 298, 520 276, 520 250" fill="none" stroke="rgba(29,78,216,0.16)" stroke-width="2" />
+                  </g>
+
+                  <g fill="none" stroke="url(#db)" stroke-width="6" stroke-linecap="round">
+                    <path d="M190 420 H610" opacity="0.28" />
+                    <path d="M230 420 V390" opacity="0.28" />
+                    <path d="M310 420 V400" opacity="0.28" />
+                    <path d="M490 420 V398" opacity="0.28" />
+                    <path d="M570 420 V388" opacity="0.28" />
+                  </g>
+
+                  <g fill="rgba(11,18,32,0.46)">
+                    <rect x="190" y="440" width="180" height="12" rx="6" />
+                    <rect x="190" y="468" width="260" height="10" rx="5" opacity="0.75" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>داده واقعی = امکان‌سنجی دقیق‌تر و بهینه‌سازی معتبر</div>
+              <div><a href="https://project.vistapower.ir/" target="_blank" rel="noopener" class="ltr">project.vistapower.ir</a></div>
+            </div>
+          </div>
+          <aside class="notes">
+            برای اینکه سامانه دقیق عمل کند، بهترین ورودی‌ها داده‌های واقعی سازمان است: تاریخچه پروژه‌های قبلی، بودجه و برنامه‌های سالانه، ظرفیت منابع انسانی، داده‌های
+            دارایی و نگهداری در صورت وجود، و داده‌های تامین و مناقصات. برای تعریف منافع هم می‌توان از شاخص‌های عملکرد شبکه استفاده کرد تا اثر پروژه‌ها قابل اندازه‌گیری باشد.
+          </aside>
+        </section>
+
+        <!-- Slide 16 -->
+        <section class="vista-slide" data-scheme="strategy" data-timeline="فناوری">
+          <div class="slide-surface">
+            <svg class="watermark" style="color: var(--accent);" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="62" y="78" width="116" height="84" rx="22" />
+                <path d="M86 120 H154" />
+                <path d="M120 162 V186" opacity="0.7" />
+                <path d="M96 186 H144" opacity="0.7" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="شبکه هوشمند ابتکار ویستا" />
+                <div class="brand__text">
+                  <div class="brand__name">شبکه هوشمند ابتکار ویستا</div>
+                  <div class="brand__meta">ارائه‌دهنده: مسعود بخشی (مدیرعامل)</div>
+                </div>
+              </div>
+              <div class="client">
+                <span>ارائه برای: شرکت برق منطقه‌ای استان سمنان</span>
+                <img src="assets/logos/client.svg" alt="کارفرما" />
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <span class="kicker">پیشنهاد معماری تولیدی</span>
+                <h2>ابزارها و فناوری‌های نرم‌افزاری پیشنهادی</h2>
+                <ul class="bullets">
+                  <li class="fragment">Frontend: وب واکنش‌گرا (<span class="ltr">React / Next.js</span>)</li>
+                  <li class="fragment">Backend: <span class="ltr">Secure API</span> (FastAPI یا Node.js)</li>
+                  <li class="fragment">Database: <span class="ltr">PostgreSQL</span> + مستندات/پیوست‌ها</li>
+                  <li class="fragment">Analytics: موتور امتیازدهی + سناریوسازی</li>
+                  <li class="fragment">Auth: <span class="ltr">RBAC</span> + (در صورت وجود) SSO/AD</li>
+                  <li class="fragment">DevOps: Docker + CI/CD + Monitoring + Backup</li>
+                </ul>
+              </div>
+
+              <div class="slide-visual" aria-hidden="true">
+                <svg class="ill" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="arch" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" style="stop-color: var(--accent); stop-opacity: 0.92" />
+                      <stop offset="1" style="stop-color: var(--accent-2); stop-opacity: 0.92" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect x="120" y="110" width="560" height="380" rx="30" fill="rgba(255,255,255,0.82)" stroke="rgba(11,18,32,0.12)" stroke-width="2" />
+
+                  <g>
+                    <rect x="170" y="160" width="460" height="82" rx="22" fill="rgba(79,70,229,0.08)" stroke="rgba(79,70,229,0.18)" stroke-width="2" />
+                    <rect x="170" y="265" width="300" height="82" rx="22" fill="rgba(16,185,129,0.08)" stroke="rgba(16,185,129,0.18)" stroke-width="2" />
+                    <rect x="490" y="265" width="140" height="82" rx="22" fill="rgba(2,132,199,0.06)" stroke="rgba(2,132,199,0.16)" stroke-width="2" />
+                    <rect x="170" y="370" width="460" height="82" rx="22" fill="rgba(11,18,32,0.05)" stroke="rgba(11,18,32,0.12)" stroke-width="2" />
+                  </g>
+
+                  <g fill="none" stroke="url(#arch)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M400 242 V265" />
+                    <path d="M400 347 V370" />
+                    <path d="M470 306 H490" opacity="0.65" />
+                  </g>
+
+                  <g fill="rgba(11,18,32,0.46)">
+                    <rect x="200" y="192" width="220" height="12" rx="6" />
+                    <rect x="200" y="296" width="180" height="12" rx="6" />
+                    <rect x="520" y="296" width="80" height="12" rx="6" opacity="0.75" />
+                    <rect x="200" y="402" width="260" height="12" rx="6" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>امنیت و مقیاس‌پذیری: پیش‌فرض طراحی</div>
+              <div><a href="https://project.vistapower.ir/" target="_blank" rel="noopener" class="ltr">project.vistapower.ir</a></div>
+            </div>
+          </div>
+          <aside class="notes">
+            برای تولید، پیشنهاد معماری این است: UI تحت وب، API امن، پایگاه داده رابطه‌ای برای پروژه‌ها و معیارها، و یک موتور تحلیل برای امتیازدهی و سناریوسازی.
+            از نظر امنیت، نقش‌محور بودن ضروری است و اگر سازمان SSO دارد، بهترین حالت اتصال به همان است. استقرار هم باید کانتینری و قابل مانیتور باشد.
+          </aside>
+        </section>
+
+        <!-- Slide 17 -->
+        <section class="vista-slide" data-scheme="infra" data-timeline="زیرساخت">
+          <div class="slide-surface">
+            <svg class="watermark" style="color: var(--accent);" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="60" y="70" width="120" height="56" rx="18" />
+                <rect x="60" y="134" width="120" height="56" rx="18" opacity="0.75" />
+                <path d="M84 98 H156" />
+                <path d="M84 162 H156" opacity="0.75" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="شبکه هوشمند ابتکار ویستا" />
+                <div class="brand__text">
+                  <div class="brand__name">شبکه هوشمند ابتکار ویستا</div>
+                  <div class="brand__meta">ارائه‌دهنده: مسعود بخشی (مدیرعامل)</div>
+                </div>
+              </div>
+              <div class="client">
+                <span>ارائه برای: شرکت برق منطقه‌ای استان سمنان</span>
+                <img src="assets/logos/client.svg" alt="کارفرما" />
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <span class="kicker">از پایلوت تا تولید</span>
+                <h2>سخت‌افزار و زیرساخت مورد نیاز</h2>
+                <ul class="bullets">
+                  <li class="fragment">Pilot: حداقل ۲ ماشین منطقی (App + DB) یا VM جدا</li>
+                  <li class="fragment">Production: افزونگی (HA) + Backup/DR</li>
+                  <li class="fragment">Storage: بر اساس تعداد پروژه‌ها، پیوست‌ها و تاریخچه</li>
+                  <li class="fragment">شبکه: TLS، تفکیک دسترسی‌ها، لاگ و مانیتورینگ</li>
+                  <li class="fragment">(اختیاری) BI/Reporting Server برای داشبوردهای سنگین</li>
+                </ul>
+              </div>
+
+              <div class="slide-visual" aria-hidden="true">
+                <svg class="ill" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="inf" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" style="stop-color: var(--accent); stop-opacity: 0.92" />
+                      <stop offset="1" style="stop-color: var(--accent-2); stop-opacity: 0.92" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect x="120" y="110" width="560" height="380" rx="30" fill="rgba(255,255,255,0.82)" stroke="rgba(11,18,32,0.12)" stroke-width="2" />
+
+                  <g>
+                    <rect x="170" y="170" width="200" height="110" rx="22" fill="rgba(29,78,216,0.08)" stroke="rgba(29,78,216,0.18)" stroke-width="2" />
+                    <rect x="430" y="170" width="200" height="110" rx="22" fill="rgba(20,184,166,0.08)" stroke="rgba(20,184,166,0.18)" stroke-width="2" />
+                    <rect x="170" y="310" width="460" height="140" rx="22" fill="rgba(11,18,32,0.05)" stroke="rgba(11,18,32,0.12)" stroke-width="2" />
+                  </g>
+
+                  <g fill="none" stroke="url(#inf)" stroke-width="6" stroke-linecap="round">
+                    <path d="M370 225 H430" />
+                    <path d="M300 310 V280" opacity="0.55" />
+                    <path d="M500 310 V280" opacity="0.55" />
+                  </g>
+
+                  <g fill="rgba(11,18,32,0.46)">
+                    <rect x="200" y="206" width="140" height="12" rx="6" />
+                    <rect x="460" y="206" width="140" height="12" rx="6" />
+                    <rect x="200" y="350" width="240" height="12" rx="6" />
+                    <rect x="200" y="378" width="320" height="10" rx="5" opacity="0.75" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>استقرار کانتینری + مانیتورینگ = پایداری سرویس</div>
+              <div><a href="https://project.vistapower.ir/" target="_blank" rel="noopener" class="ltr">project.vistapower.ir</a></div>
+            </div>
+          </div>
+          <aside class="notes">
+            برای پایلوت، دو ماشین منطقی کافی است تا اپلیکیشن و دیتابیس جدا باشند. برای تولید، افزونگی و بکاپ و بازیابی اهمیت دارد. حجم ذخیره‌سازی به تعداد پروژه‌ها
+            و مستندات پیوست و دوره نگهداری بستگی دارد. ارتباطات باید رمزنگاری شود و لاگ و مانیتورینگ حتماً فعال باشد.
+          </aside>
+        </section>
+
+        <!-- Slide 18 -->
+        <section class="vista-slide" data-scheme="strategy" data-timeline="نقشه راه">
+          <div class="slide-surface">
+            <svg class="watermark" style="color: var(--accent);" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M56 170 C86 130, 108 152, 132 122 C154 94, 176 104, 196 78" />
+                <path d="M56 170 H196" opacity="0.45" />
+              </g>
+              <g fill="currentColor">
+                <circle cx="56" cy="170" r="7" />
+                <circle cx="132" cy="122" r="7" />
+                <circle cx="196" cy="78" r="7" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="شبکه هوشمند ابتکار ویستا" />
+                <div class="brand__text">
+                  <div class="brand__name">شبکه هوشمند ابتکار ویستا</div>
+                  <div class="brand__meta">ارائه‌دهنده: مسعود بخشی (مدیرعامل)</div>
+                </div>
+              </div>
+              <div class="client">
+                <span>ارائه برای: شرکت برق منطقه‌ای استان سمنان</span>
+                <img src="assets/logos/client.svg" alt="کارفرما" />
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <span class="kicker">موفقیت = KPIهای قابل سنجش</span>
+                <h2>معیارهای موفقیت و نقشه راه اجرا</h2>
+                <ul class="bullets">
+                  <li class="fragment">کاهش زمان تصمیم‌گیری تصویب پروژه</li>
+                  <li class="fragment">افزایش شفافیت و قابلیت دفاع تصمیم</li>
+                  <li class="fragment">بهبود استفاده از بودجه و منابع (Capacity Fit)</li>
+                  <li class="fragment">کاهش پروژه‌های نیمه‌تمام/کم‌اثر</li>
+                </ul>
+                <div class="chips">
+                  <span class="chip chip--accent fragment">۱) تثبیت معیارها و وزن‌ها</span>
+                  <span class="chip fragment">۲) اتصال داده‌ها و پاکسازی</span>
+                  <span class="chip fragment">۳) پایلوت روی یک حوزه</span>
+                  <span class="chip fragment">۴) استقرار مرحله‌ای و آموزش</span>
+                  <span class="chip fragment">۵) بهبود مستمر</span>
+                </div>
+              </div>
+
+              <div class="slide-visual" aria-hidden="true">
+                <svg class="ill" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="road" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" style="stop-color: var(--accent); stop-opacity: 0.92" />
+                      <stop offset="1" style="stop-color: var(--accent-2); stop-opacity: 0.92" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect x="120" y="110" width="560" height="380" rx="30" fill="rgba(255,255,255,0.82)" stroke="rgba(11,18,32,0.12)" stroke-width="2" />
+
+                  <g fill="none" stroke="rgba(11,18,32,0.18)" stroke-width="4" stroke-linecap="round">
+                    <path d="M180 320 H620" />
+                  </g>
+
+                  <g fill="url(#road)">
+                    <circle cx="200" cy="320" r="12" />
+                    <circle cx="305" cy="320" r="12" opacity="0.9" />
+                    <circle cx="410" cy="320" r="12" opacity="0.8" />
+                    <circle cx="515" cy="320" r="12" opacity="0.7" />
+                    <circle cx="620" cy="320" r="12" opacity="0.65" />
+                  </g>
+
+                  <g fill="rgba(11,18,32,0.52)">
+                    <rect x="175" y="250" width="80" height="12" rx="6" />
+                    <rect x="270" y="380" width="110" height="12" rx="6" opacity="0.75" />
+                    <rect x="390" y="250" width="100" height="12" rx="6" opacity="0.75" />
+                    <rect x="495" y="380" width="120" height="12" rx="6" opacity="0.70" />
+                    <rect x="585" y="250" width="70" height="12" rx="6" opacity="0.70" />
+                  </g>
+
+                  <g fill="none" stroke="url(#road)" stroke-width="6" stroke-linecap="round">
+                    <path d="M200 308 V282" />
+                    <path d="M305 332 V358" opacity="0.8" />
+                    <path d="M410 308 V282" opacity="0.75" />
+                    <path d="M515 332 V358" opacity="0.7" />
+                    <path d="M620 308 V282" opacity="0.65" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>دمو امروز، مسیر استقرار مرحله‌ای فردا</div>
+              <div><a href="https://project.vistapower.ir/" target="_blank" rel="noopener" class="ltr">project.vistapower.ir</a></div>
+            </div>
+          </div>
+          <aside class="notes">
+            موفقیت این سامانه یعنی تصمیم‌گیری سریع‌تر و قابل دفاع‌تر، استفاده بهتر از بودجه و منابع، و کاهش پروژه‌های کم‌اثر یا نیمه‌تمام. اجرای استاندارد هم
+            مرحله‌ای است: اول معیارها و وزن‌ها تثبیت می‌شود، بعد داده‌ها وارد و پاکسازی می‌شود، پایلوت اجرا می‌کنیم و سپس استقرار مرحله‌ای با آموزش انجام می‌شود.
+            بعد از آن بهبود مستمر بر اساس داده‌های واقعی تصمیم و نتایج پروژه‌ها انجام می‌شود.
+          </aside>
+        </section>
+      </div>
+    </div>
+
+    <script src="vendor/reveal/dist/reveal.js"></script>
+    <script src="vendor/reveal/plugin/notes/notes.js"></script>
+    <script type="module" src="js/deck.js"></script>
+  </body>
+</html>
